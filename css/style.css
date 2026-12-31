@@ -767,9 +767,6 @@ section:last-of-type {
 
 .resume-skills {
   margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
 }
 
 .resume-skill-category {
@@ -778,7 +775,11 @@ section:last-of-type {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--site-accent);
-  margin: 0 0 4px;
+  margin: 20px 0 4px;
+}
+
+.resume-skill-category:first-child {
+  margin-top: 0;
 }
 
 .resume-skill-items {
