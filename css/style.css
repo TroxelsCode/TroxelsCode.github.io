@@ -846,6 +846,78 @@ section:last-of-type {
   margin-bottom: 0;
 }
 
+/* ---- writing ---- */
+
+.writing-index,
+.writing-article {
+  padding: 48px 0;
+}
+
+.writing-index h1 {
+  font-size: clamp(2rem, 5vw, 2.5rem);
+}
+
+.writing-article h1 {
+  font-size: clamp(1.6rem, 4vw, 2.25rem);
+  line-height: 1.25;
+  max-width: 28ch;
+}
+
+.writing-article .section-eyebrow a {
+  color: inherit;
+}
+
+.writing-date {
+  margin-top: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--site-muted);
+}
+
+.writing-body {
+  margin-top: 32px;
+  max-width: 68ch;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.writing-body p + p {
+  margin-top: 1.25em;
+}
+
+.writing-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 32px;
+}
+
+.writing-entry {
+  max-width: 68ch;
+}
+
+.writing-entry + .writing-entry {
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--site-border);
+}
+
+.writing-entry h2 {
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+.writing-entry h2 a {
+  color: var(--site-text);
+}
+
+.writing-entry h2 a:hover {
+  color: var(--site-accent);
+}
+
+.writing-entry .writing-date {
+  margin: 6px 0 10px;
+}
+
 /* ---- footer ---- */
 
 .site-footer {

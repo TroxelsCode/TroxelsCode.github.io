@@ -8,6 +8,7 @@ The homepage is a real static site: nav, intro banner, an interactive
 hero, a stats strip, and a promotion timeline. The `/resume/` route has
 real content, synced in from a separate private repo that owns the
 resume's content and generator (see `AGENTS.md` for the sync mechanic).
+The `/writing/` route lists longer written pieces, one page each.
 
 The hero is a network topology / failover visualization built in the open
 under `topology/`: a pure engine (no DOM) computing reachability and
@@ -71,6 +72,8 @@ it would bypass that build and start publishing both.
 index.html                          Site entry point (homepage)
 resume/index.html                   Resume route - content synced in from a separate repo via
                                      scripts/sync_resume.py; shares site nav/footer chrome
+writing/index.html                  Writing section: the list of pieces
+writing/<slug>/index.html           One directory per piece
 scripts/sync_resume.py              Splices a generated resume fragment into resume/index.html
 css/, js/                           Site stylesheet and scripts (main.js classic, hero.js module)
 favicon.svg                         Tab icon; carries its own prefers-color-scheme rule so it

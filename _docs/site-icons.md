@@ -1,7 +1,8 @@
 # Site icons and favicon
 
 **Read this file before editing any of:** `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`,
-`_icons/`, or the icon `<link>` block in the `<head>` of `index.html` or `resume/index.html`.
+`_icons/`, or the icon `<link>` block in the `<head>` of any page (`index.html`, `resume/index.html`, and both
+pages under `writing/`).
 
 Moved out of `AGENTS.md` on 2026-11-13. Site-wide rules - the ASCII-only rule and its
 binary-asset carve-out, reading and writing PNGs with the Python stdlib, the headless Edge

@@ -22,6 +22,8 @@ global instructions telling you which you are, ask the user before editing anyth
 - **Employer or client specifics** - client names, real hostnames, internal IP addressing, the topology or security controls of any REAL network, vendor or contract terms, anything under NDA. The network diagrams this site is built around are deliberately generic and illustrative; keep them that way, and never "improve" them with details from a live environment.
 - **Private circumstances the user has not chosen to publish** - health, employment negotiations, personal routines, anything about their household or location.
 
+**One approved exception (user decision, 2026-12-30):** the text of `writing/ai-agents-across-it-systems/index.html` was approved for publication in full. It covers that page only and sets no precedent for later pieces, other docs or the diagrams. See `_docs/writing.md`.
+
 **If a future session needs private context to do good work, it does not go here.** Keep it in a file *outside* the repository and load it from there - an `@path` import line in `CLAUDE.md` for Claude Code, or the global `~/.codex/AGENTS.md` for Codex, which has no import mechanism - so no `git add` can publish it by accident. A gitignored file inside the repo is weaker protection - a broad `git add` can still be talked into staging it, and nothing about the filename warns you at review time.
 
 **When in doubt, ask the user before writing it down.** Something merely awkward in public is a judgment call. Something containing PII, credentials, or client data is not, and once pushed the only remedy is rewriting history and force-pushing, which cannot recall existing clones, forks, or caches.
@@ -48,6 +50,7 @@ never answer a question about an exhibit or subsystem from memory or from this f
 | `_docs/exhibit-3-toolcall.md` | `toolcall/`, `_tests/toolcall-*.html` (prototype, not yet on the homepage) |
 | `_docs/exhibit-shell.md` | adding a homepage exhibit row, or changing how `.hero-disclosure-summary` sticks or how `--hero-summary-h` is published |
 | `_docs/resume-sync.md` | "run the resume sync", `resume/index.html`, `scripts/sync_resume.py`, the "---- resume page ----" block in `css/style.css` |
+| `_docs/writing.md` | `writing/`, the "---- writing ----" block in `css/style.css`, adding a new piece |
 | `_docs/site-icons.md` | `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `_icons/`, the icon `<link>` block in a page `<head>` |
 | `_docs/deploy-notes.md` | a Pages build that fails or hangs, build-status views that disagree, how Jekyll treats a root `.md` |
 | `_docs/todos.md` | any question about what is open, deferred, or already shipped |
@@ -248,7 +251,7 @@ file is the sole source of truth going forward.
 
 **Phase 1 COMPLETE (2026-08-04): static homepage skeleton.**
 `index.html` / `css/style.css` / `js/main.js` are no longer the placeholder. Built: nav
-(`sean troxel` wordmark + Home/Resume, no Contact/Projects items - see below), header/intro
+(`sean troxel` wordmark + Home/Writing/Resume, no Contact/Projects items - see below; Writing was added 2026-12-30), header/intro
 banner with the hero tagline (`hero-tagline` in `index.html`, finalized 2026-08-08 - see the
 placeholder-copy resolution in Open items/TODOs), the hero slot (`#hero-mount` / `.hero-mount` in
 `css/style.css`, filled for real by exhibit #1 - see `_docs/exhibit-1-topology.md`), stats strip (real figures, both endpoint numbers shown with the ~2,000
